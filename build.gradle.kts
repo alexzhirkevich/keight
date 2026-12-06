@@ -93,7 +93,7 @@ subprojects {
             browser()
         }
         wasmWasi {
-            nodejs()
+            wasmtime()
         }
 
         iosArm64()
@@ -101,7 +101,6 @@ subprojects {
         iosSimulatorArm64()
         macosArm64()
         watchosSimulatorArm64()
-        watchosArm32()
         watchosArm64()
         watchosDeviceArm64()
         tvosSimulatorArm64()
@@ -110,11 +109,6 @@ subprojects {
         linuxX64()
         linuxArm64()
         mingwX64()
-
-        androidNativeArm32()
-        androidNativeArm64()
-        androidNativeX86()
-        androidNativeX64()
     }
 
     mavenPublishing {
