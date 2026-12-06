@@ -1,9 +1,9 @@
 [versions]
-kotlin="2.4.21"
-agp = "9.3.2"
-coroutines="1.10.2"
-datetime="0.7.1"
-maven-publish="0.37.0"
+kotlin = "2.5.0"
+agp = "9.5.3"
+coroutines = "1.11.0"
+datetime = "0.8.0"
+maven-publish = "0.37.0"
 jetbrains-annotations = "26.1.0"
 
 [libraries]
